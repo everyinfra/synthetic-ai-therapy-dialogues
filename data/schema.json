@@ -1,0 +1,54 @@
+{
+  "repo": "synthetic-ai-therapy-dialogues",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "train.parquet",
+      "rows": 1307762,
+      "bytes": 118858371,
+      "columns": [
+        {
+          "column": "conversations",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column3",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column4",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column5",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column6",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column7",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column8",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column9",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
